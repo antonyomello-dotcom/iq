@@ -1,0 +1,535 @@
+{
+  "gerado_em": "2026-06-24T15:04:28.672096",
+  "dias_analisados": 7,
+  "estrategia": "Quadrante 5 Velas — minoria Q1+Q2 → entrada 1ª vela Q3",
+  "ativos": [
+    {
+      "ativo": "EURGBP-OTC",
+      "win_rate_geral": 50.7,
+      "total_sinais": 1494,
+      "wins": 757,
+      "melhores_horarios": [
+        {
+          "hora": "14:35",
+          "total": 7,
+          "wins": 7,
+          "wr": 100.0,
+          "calls": 5,
+          "puts": 2
+        },
+        {
+          "hora": "10:55",
+          "total": 6,
+          "wins": 6,
+          "wr": 100.0,
+          "calls": 2,
+          "puts": 4
+        },
+        {
+          "hora": "12:15",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 4,
+          "puts": 1
+        },
+        {
+          "hora": "14:40",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "21:00",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 0,
+          "puts": 5
+        },
+        {
+          "hora": "01:40",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 2,
+          "puts": 4
+        },
+        {
+          "hora": "02:35",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 4,
+          "puts": 2
+        },
+        {
+          "hora": "05:15",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 1,
+          "puts": 5
+        },
+        {
+          "hora": "07:40",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 1,
+          "puts": 5
+        },
+        {
+          "hora": "10:05",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 6,
+          "puts": 0
+        }
+      ]
+    },
+    {
+      "ativo": "EURUSD-OTC",
+      "win_rate_geral": 50.2,
+      "total_sinais": 1509,
+      "wins": 757,
+      "melhores_horarios": [
+        {
+          "hora": "12:10",
+          "total": 7,
+          "wins": 7,
+          "wr": 100.0,
+          "calls": 4,
+          "puts": 3
+        },
+        {
+          "hora": "14:25",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 1,
+          "puts": 4
+        },
+        {
+          "hora": "00:30",
+          "total": 7,
+          "wins": 6,
+          "wr": 85.7,
+          "calls": 5,
+          "puts": 2
+        },
+        {
+          "hora": "02:25",
+          "total": 7,
+          "wins": 6,
+          "wr": 85.7,
+          "calls": 2,
+          "puts": 5
+        },
+        {
+          "hora": "10:50",
+          "total": 7,
+          "wins": 6,
+          "wr": 85.7,
+          "calls": 5,
+          "puts": 2
+        },
+        {
+          "hora": "18:20",
+          "total": 7,
+          "wins": 6,
+          "wr": 85.7,
+          "calls": 3,
+          "puts": 4
+        },
+        {
+          "hora": "18:45",
+          "total": 7,
+          "wins": 6,
+          "wr": 85.7,
+          "calls": 3,
+          "puts": 4
+        },
+        {
+          "hora": "00:10",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 2,
+          "puts": 4
+        },
+        {
+          "hora": "06:00",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 3,
+          "puts": 3
+        },
+        {
+          "hora": "07:30",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 4,
+          "puts": 2
+        }
+      ]
+    },
+    {
+      "ativo": "EURCHF",
+      "win_rate_geral": 49.4,
+      "total_sinais": 1087,
+      "wins": 537,
+      "melhores_horarios": [
+        {
+          "hora": "02:15",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "13:00",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "17:00",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 0,
+          "puts": 5
+        },
+        {
+          "hora": "02:05",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 2,
+          "puts": 3
+        },
+        {
+          "hora": "04:25",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 2,
+          "puts": 3
+        },
+        {
+          "hora": "04:30",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 1,
+          "puts": 4
+        },
+        {
+          "hora": "07:45",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 2,
+          "puts": 3
+        },
+        {
+          "hora": "09:45",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "14:40",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 1,
+          "puts": 4
+        },
+        {
+          "hora": "17:10",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 3,
+          "puts": 2
+        }
+      ]
+    },
+    {
+      "ativo": "GBPUSD",
+      "win_rate_geral": 48.3,
+      "total_sinais": 1107,
+      "wins": 535,
+      "melhores_horarios": [
+        {
+          "hora": "02:00",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 4,
+          "puts": 1
+        },
+        {
+          "hora": "04:15",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 4,
+          "puts": 1
+        },
+        {
+          "hora": "00:10",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 1,
+          "puts": 4
+        },
+        {
+          "hora": "04:40",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "05:55",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "06:15",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 0,
+          "puts": 5
+        },
+        {
+          "hora": "06:25",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "06:40",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 5,
+          "puts": 0
+        },
+        {
+          "hora": "07:35",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 2,
+          "puts": 3
+        },
+        {
+          "hora": "10:50",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 2,
+          "puts": 3
+        }
+      ]
+    },
+    {
+      "ativo": "GBPUSD-OTC",
+      "win_rate_geral": 48.2,
+      "total_sinais": 1476,
+      "wins": 711,
+      "melhores_horarios": [
+        {
+          "hora": "02:55",
+          "total": 6,
+          "wins": 6,
+          "wr": 100.0,
+          "calls": 3,
+          "puts": 3
+        },
+        {
+          "hora": "01:50",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "07:10",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 4,
+          "puts": 1
+        },
+        {
+          "hora": "18:20",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 1,
+          "puts": 4
+        },
+        {
+          "hora": "19:05",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 4,
+          "puts": 1
+        },
+        {
+          "hora": "22:55",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 4,
+          "puts": 1
+        },
+        {
+          "hora": "17:50",
+          "total": 7,
+          "wins": 6,
+          "wr": 85.7,
+          "calls": 3,
+          "puts": 4
+        },
+        {
+          "hora": "18:50",
+          "total": 7,
+          "wins": 6,
+          "wr": 85.7,
+          "calls": 4,
+          "puts": 3
+        },
+        {
+          "hora": "06:30",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 2,
+          "puts": 4
+        },
+        {
+          "hora": "15:50",
+          "total": 6,
+          "wins": 5,
+          "wr": 83.3,
+          "calls": 2,
+          "puts": 4
+        }
+      ]
+    },
+    {
+      "ativo": "EURUSD",
+      "win_rate_geral": 48.1,
+      "total_sinais": 1097,
+      "wins": 528,
+      "melhores_horarios": [
+        {
+          "hora": "04:15",
+          "total": 5,
+          "wins": 5,
+          "wr": 100.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "00:10",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 0,
+          "puts": 5
+        },
+        {
+          "hora": "00:30",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "01:20",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 2,
+          "puts": 3
+        },
+        {
+          "hora": "02:35",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 1,
+          "puts": 4
+        },
+        {
+          "hora": "03:20",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "04:55",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 2,
+          "puts": 3
+        },
+        {
+          "hora": "10:15",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 3,
+          "puts": 2
+        },
+        {
+          "hora": "10:50",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 2,
+          "puts": 3
+        },
+        {
+          "hora": "11:50",
+          "total": 5,
+          "wins": 4,
+          "wr": 80.0,
+          "calls": 1,
+          "puts": 4
+        }
+      ]
+    }
+  ]
+}

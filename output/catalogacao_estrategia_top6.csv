@@ -1,0 +1,3 @@
+paridade,data,status,direcao,resultado,q1_verde,q1_vermelha,q2_verde,q2_vermelha,minoria,entrada
+EURUSD,2026-06-17,VALIDO,verde,LOSS,3,2,1,4,verde,vermelha
+GBPUSD,2026-06-17,VALIDO,vermelha,WIN,3,2,3,2,vermelha,vermelha

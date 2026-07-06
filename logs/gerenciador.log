@@ -1,0 +1,744 @@
+2026-06-18 20:33:34,323 | WARNING | Arquivo config_gerenciador.json criado com valores padrão. EDITE com seu e-mail/senha antes de rodar de novo!
+2026-06-18 20:35:49,090 | INFO    | ============================================================
+2026-06-18 20:35:49,090 | INFO    |   GERENCIADOR AUTÔNOMO VSR — INICIANDO
+2026-06-18 20:35:49,090 | INFO    |   Estratégia: QUADRANTE
+2026-06-18 20:35:49,090 | INFO    | ============================================================
+2026-06-18 20:35:49,090 | INFO    | Conectando à IQ Option (tentativa 1/7)...
+2026-06-18 20:35:54,255 | INFO    | ✅ Conectado! Conta PRACTICE | Saldo $8633.50
+2026-06-18 20:35:55,817 | INFO    | 🌅 Novo dia iniciado | Saldo: $8633.50
+2026-06-18 20:35:57,296 | INFO    | 🎯 Sinal: GBPUSD-OTC PUT | Score 85 | $4.40 | Quadrante vermelha minoria | EMA9 baixo
+2026-06-18 20:35:57,782 | INFO    | ⚡ ENTRADA | GBPUSD-OTC PUT $4.40 | Score 85
+2026-06-18 20:36:00,658 | INFO    | 🎯 Sinal: USDCHF-OTC CALL | Score 60 | $3.40 | Quadrante verde minoria | EMA9 cima
+2026-06-18 20:36:01,036 | INFO    | ⚡ ENTRADA | USDCHF-OTC CALL $3.40 | Score 60
+2026-06-18 20:36:03,395 | INFO    | 🎯 Sinal: EURJPY-OTC CALL | Score 60 | $3.40 | Quadrante verde minoria | EMA9 cima
+2026-06-18 20:36:03,781 | INFO    | ⚡ ENTRADA | EURJPY-OTC CALL $3.40 | Score 60
+2026-06-18 20:37:01,368 | INFO    | ❌ LOSS -0.44
+2026-06-18 20:37:01,878 | INFO    | ⚡ GALE 1 | GBPUSD-OTC PUT $9.68 | Score 85
+2026-06-18 20:37:03,907 | INFO    | 🎯 Sinal: EURGBP-OTC PUT | Score 60 | $3.40 | Quadrante vermelha minoria | EMA9 baixo
+2026-06-18 20:37:04,312 | INFO    | ⚡ ENTRADA | EURGBP-OTC PUT $3.40 | Score 60
+2026-06-18 20:37:04,642 | INFO    | ❌ LOSS -10.12
+2026-06-18 20:37:05,086 | INFO    | ⚡ GALE 1 | USDCHF-OTC CALL $7.48 | Score 60
+2026-06-18 20:37:07,359 | INFO    | ❌ LOSS -14.20
+2026-06-18 20:37:07,895 | INFO    | ⚡ GALE 1 | EURJPY-OTC CALL $7.48 | Score 60
+2026-06-18 20:37:08,310 | INFO    | 🛑 Perda máxima diária atingida! $-32.88
+2026-06-18 20:37:08,310 | INFO    | 😴 Aguardando o próximo dia...
+2026-06-18 20:38:05,465 | INFO    | ❌ LOSS -0.26
+2026-06-18 20:38:05,896 | INFO    | ⚡ GALE 2 | GBPUSD-OTC PUT $21.30 | Score 85
+2026-06-18 20:38:07,939 | INFO    | ❌ LOSS -18.16
+2026-06-18 20:38:08,433 | INFO    | ⚡ GALE 1 | EURGBP-OTC PUT $7.48 | Score 60
+2026-06-18 20:38:08,784 | INFO    | ❌ LOSS -18.16
+2026-06-18 20:38:09,238 | INFO    | ⚡ GALE 2 | USDCHF-OTC CALL $16.46 | Score 60
+2026-06-18 20:38:11,557 | INFO    | ❌ LOSS -27.14
+2026-06-18 20:38:11,952 | INFO    | ⚡ GALE 2 | EURJPY-OTC CALL $16.46 | Score 60
+2026-06-18 20:39:09,434 | INFO    | ❌ LOSS -40.40
+2026-06-18 20:39:12,158 | INFO    | ❌ LOSS -32.92
+2026-06-18 20:39:12,780 | INFO    | ⚡ GALE 2 | EURGBP-OTC PUT $16.46 | Score 60
+2026-06-18 20:39:13,095 | INFO    | ❌ LOSS -32.92
+2026-06-18 20:39:15,635 | INFO    | ❌ LOSS -16.46
+2026-06-18 20:40:16,367 | INFO    | ✅ WIN +30.78
+2026-06-18 20:54:46,732 | INFO    | ============================================================
+2026-06-18 20:54:46,736 | INFO    |   GERENCIADOR AUTÔNOMO VSR — CORE REBOOTADO
+2026-06-18 20:54:46,736 | INFO    | ============================================================
+2026-06-18 20:54:46,736 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-18 20:54:51,401 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8571.34
+2026-06-18 20:54:51,681 | INFO    | 🌅 Ciclo do dia iniciado | Saldo Base: $8571.34
+2026-06-18 20:54:52,843 | INFO    | 🎯 Sinal Identificado: EURUSD-OTC -> PUT | Motivo: Tendência Baixa (SMA200/EMA21) | RSI: 50.27
+2026-06-18 20:54:53,229 | INFO    | ⚡ ENTRADA ENVIADA | EURUSD-OTC | PUT | $4.00
+2026-06-18 20:55:20,578 | ERROR   | Connection is already closed.
+2026-06-18 20:55:55,845 | INFO    | ❌ Resultado: LOSS (-4.00)
+2026-06-18 20:55:56,985 | ERROR   | Erro na execução da ordem: Connection is already closed.
+2026-06-18 21:03:08,001 | INFO    | ============================================================
+2026-06-18 21:03:08,001 | INFO    |   GERENCIADOR AUTÔNOMO VSR — REBOOT INTEGRAL
+2026-06-18 21:03:08,011 | INFO    | ============================================================
+2026-06-18 21:03:08,011 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-18 21:03:11,691 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8574.82
+2026-06-18 21:03:11,944 | INFO    | 🌅 Ciclo do dia iniciado | Saldo Base: $8574.82
+2026-06-18 21:03:13,096 | INFO    | 🎯 Sinal Identificado: EURUSD-OTC -> PUT | Motivo: Macro Baixa | RSI: 40.93
+2026-06-18 21:03:13,519 | INFO    | ⚡ ENTRADA ENVIADA | EURUSD-OTC | PUT | $3.40
+2026-06-18 21:03:13,519 | INFO    | ⏳ Aguardando encerramento do bloco do candle...
+2026-06-18 21:03:13,519 | ERROR   | ⚠️ Perda de frames no WebSocket (IQ_Option.check_win_v2() missing 1 required positional argument: 'polling_time'). Verificando alteração de saldo...
+2026-06-18 21:03:18,522 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-18 21:03:19,123 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-18 21:03:21,265 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8571.42
+2026-06-18 21:03:22,082 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8571.42
+2026-06-18 21:03:22,358 | INFO    | ❌ Resultado Processado: LOSS (-3.40)
+2026-06-18 21:03:22,795 | INFO    | ⚡ GALE 1 ENVIADA | EURUSD-OTC | PUT | $7.48
+2026-06-18 21:03:22,796 | INFO    | ⏳ Aguardando encerramento do bloco do candle...
+2026-06-18 21:03:22,796 | ERROR   | ⚠️ Perda de frames no WebSocket (IQ_Option.check_win_v2() missing 1 required positional argument: 'polling_time'). Verificando alteração de saldo...
+2026-06-18 21:03:27,799 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-18 21:03:28,727 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-18 21:03:29,422 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-18 21:03:39,442 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-18 21:03:39,744 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-18 21:03:49,795 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-18 21:03:52,811 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8563.94
+2026-06-18 21:03:52,811 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8563.94
+2026-06-18 21:03:53,074 | INFO    | ❌ Resultado Processado: LOSS (-7.48)
+2026-06-18 21:03:53,517 | INFO    | ⚡ GALE 2 ENVIADA | EURUSD-OTC | PUT | $16.46
+2026-06-18 21:03:53,524 | INFO    | ⏳ Aguardando encerramento do bloco do candle...
+2026-06-18 21:03:53,524 | ERROR   | ⚠️ Perda de frames no WebSocket (IQ_Option.check_win_v2() missing 1 required positional argument: 'polling_time'). Verificando alteração de saldo...
+2026-06-18 21:03:58,532 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-18 21:04:00,595 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8547.48
+2026-06-18 21:04:00,870 | INFO    | ❌ Resultado Processado: LOSS (-16.46)
+2026-06-18 21:04:02,231 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-18 21:07:03,159 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-18 21:07:08,470 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8578.26
+2026-06-18 21:07:08,771 | INFO    | ============================================================
+2026-06-18 21:07:08,771 | INFO    |  GERENCIADOR AUTÔNOMO VSR — REBOOT INTEGRAL
+2026-06-18 21:07:08,771 | INFO    | ============================================================
+2026-06-18 21:07:08,771 | INFO    | 🌅 Ciclo do dia iniciado | Saldo Base: $8578.26
+2026-06-18 21:07:09,096 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-18 21:27:16,234 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-18 21:47:23,762 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-19 00:00:08,430 | INFO    | ============================================================
+2026-06-19 00:00:08,438 | INFO    |  GERENCIADOR AUTÔNOMO VSR — REBOOT INTEGRAL
+2026-06-19 00:00:08,438 | INFO    | ============================================================
+2026-06-19 00:00:08,438 | INFO    | 🌅 Ciclo do dia iniciado | Saldo Base: $8578.26
+2026-06-19 08:00:09,734 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-19 08:20:16,844 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-19 08:40:25,148 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-19 09:00:33,581 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-19 09:20:42,009 | WARNING | ⏸ ⚠️ Sequência de losses detectada. Pausando para proteção.
+2026-06-19 09:21:48,554 | INFO    | Conectando à IQ Option (tentativa 1/3)...
+2026-06-19 09:21:53,219 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8578.26
+2026-06-19 09:21:53,520 | INFO    | ============================================================
+2026-06-19 09:21:53,520 | INFO    |  🌅 NOVO CICLO DIÁRIO INICIADO | Saldo Base: $8578.26
+2026-06-19 09:21:53,521 | INFO    | ============================================================
+2026-06-19 09:21:54,407 | INFO    | 🎯 SINAL VÁLIDO IDENTIFICADO: EURUSD-OTC -> CALL | Macro Alta Confirmada | RSI: 67.26
+2026-06-19 09:21:55,060 | INFO    | ⚡ ENTRADA ENVIADA VIA API | EURUSD-OTC | CALL | $3.60
+2026-06-19 09:28:18,018 | INFO    | Conectando à IQ Option (tentativa 1/3)...
+2026-06-19 09:28:23,844 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8581.39
+2026-06-19 09:28:24,108 | INFO    | ============================================================
+2026-06-19 09:28:24,108 | INFO    |  🌅 NOVO CICLO DIÁRIO INICIADO | Saldo Base: $8581.39
+2026-06-19 09:28:24,108 | INFO    | ============================================================
+2026-06-19 09:28:25,078 | INFO    | 🎯 SINAL VÁLIDO IDENTIFICADO: EURUSD-OTC -> CALL | Macro Alta Confirmada | RSI: 67.21
+2026-06-19 09:28:25,693 | INFO    | ⚡ ENTRADA ENVIADA VIA API | EURUSD-OTC | CALL | $3.60
+2026-06-19 13:31:16,574 | INFO    | Conectando à IQ Option (tentativa 1/3)...
+2026-06-19 13:31:20,752 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8577.79
+2026-06-19 13:33:02,649 | INFO    | Conectando à IQ Option (tentativa 1/3)...
+2026-06-19 13:33:06,962 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8577.79
+2026-06-19 13:33:07,252 | INFO    | ============================================================
+2026-06-19 13:33:07,252 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8577.79
+2026-06-19 13:33:07,252 | INFO    | ============================================================
+2026-06-19 13:34:00,208 | INFO    | 👀 Verificando EURJPY-OTC  | Fora do horário do quadrante (Minuto atual: 34:00)
+2026-06-19 13:34:00,493 | INFO    | 👀 Verificando GBPJPY-OTC  | Fora do horário do quadrante (Minuto atual: 34:00)
+2026-06-19 13:34:45,726 | INFO    | 🎯 SINAL MHI IDENTIFICADO: EURUSD-OTC -> PUT | MHI Minoria Vermelha (['VERMELHA', 'VERDE', 'VERDE']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 13:34:46,107 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | EURUSD-OTC | PUT | $4.40
+2026-06-19 13:39:18,895 | INFO    | Conectando à IQ Option (tentativa 1/3)...
+2026-06-19 13:39:22,850 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8581.62
+2026-06-19 13:39:23,161 | INFO    | ============================================================
+2026-06-19 13:39:23,162 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8581.62
+2026-06-19 13:39:23,162 | INFO    | ============================================================
+2026-06-19 13:39:23,442 | INFO    | ------------------------------------------------------------
+2026-06-19 13:39:23,442 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 13:39:23,442 | INFO    |  • Saldo em Conta : $8581.62
+2026-06-19 13:39:23,447 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 13:39:23,447 | INFO    |  • Placar do Dia  : 0 WINS — 0 LOSSES
+2026-06-19 13:39:23,449 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 13:39:23,449 | INFO    | ------------------------------------------------------------
+2026-06-19 13:39:45,441 | INFO    | 🎯 SINAL MHI IDENTIFICADO: NZDUSD-OTC -> CALL | MHI Minoria Verde (['VERDE', 'VERMELHA', 'VERMELHA']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 13:39:45,799 | WARNING | Ordem recusada pela corretora para o ativo NZDUSD-OTC.
+2026-06-19 13:39:47,960 | INFO    | 🎯 SINAL MHI IDENTIFICADO: USDCHF-OTC -> CALL | MHI Minoria Verde (['VERMELHA', 'VERMELHA', 'VERMELHA']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 13:39:48,345 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | USDCHF-OTC | CALL | $4.40
+2026-06-19 13:43:41,253 | INFO    | Conectando à IQ Option (tentativa 1/3)...
+2026-06-19 13:43:45,817 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8585.45
+2026-06-19 13:43:46,095 | INFO    | ============================================================
+2026-06-19 13:43:46,095 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8585.45
+2026-06-19 13:43:46,095 | INFO    | ============================================================
+2026-06-19 13:43:46,349 | INFO    | ------------------------------------------------------------
+2026-06-19 13:43:46,349 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 13:43:46,349 | INFO    |  • Saldo em Conta : $8585.45
+2026-06-19 13:43:46,349 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 13:43:46,349 | INFO    |  • Placar do Dia  : 0 WINS — 0 LOSSES
+2026-06-19 13:43:46,360 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 13:43:46,360 | INFO    | ------------------------------------------------------------
+2026-06-19 13:44:00,336 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 44:00)
+2026-06-19 13:44:00,615 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 44:00)
+2026-06-19 13:44:00,943 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 44:00)
+2026-06-19 13:44:00,943 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou sem resposta de velas
+2026-06-19 13:44:00,943 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou sem resposta de velas
+2026-06-19 13:44:45,663 | INFO    | 🎯 SINAL MHI IDENTIFICADO: USDCHF-OTC -> CALL | MHI Minoria Verde (['VERMELHA', 'VERMELHA', 'VERMELHA']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 13:44:46,008 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | USDCHF-OTC | CALL | $4.40
+2026-06-19 13:44:46,008 | INFO    | ⏳ Aguardando processamento do resultado (Id: 14004531831)...
+2026-06-19 13:51:31,508 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 13:51:36,294 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8581.05
+2026-06-19 13:51:36,579 | INFO    | ============================================================
+2026-06-19 13:51:36,579 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8581.05
+2026-06-19 13:51:36,581 | INFO    | ============================================================
+2026-06-19 13:51:36,835 | INFO    | ------------------------------------------------------------
+2026-06-19 13:51:36,835 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 13:51:36,835 | INFO    |  • Saldo em Conta : $8581.05
+2026-06-19 13:51:36,835 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 13:51:36,835 | INFO    |  • Placar do Dia  : 0 WINS — 0 LOSSES
+2026-06-19 13:51:36,835 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 13:51:36,835 | INFO    | ------------------------------------------------------------
+2026-06-19 13:52:00,380 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 52:00)
+2026-06-19 13:52:00,652 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 52:00)
+2026-06-19 13:52:00,988 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 52:00)
+2026-06-19 13:52:00,990 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou sem resposta de velas
+2026-06-19 13:52:00,992 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou sem resposta de velas
+2026-06-19 13:53:00,148 | INFO    | 👀 Verificando USDJPY-OTC  | Fora do horário do quadrante (Minuto atual: 53:00)
+2026-06-19 13:53:00,414 | INFO    | 👀 Verificando NZDUSD-OTC  | Fora do horário do quadrante (Minuto atual: 53:00)
+2026-06-19 13:53:00,683 | INFO    | 👀 Verificando USDCHF-OTC  | Fora do horário do quadrante (Minuto atual: 53:00)
+2026-06-19 13:53:00,970 | INFO    | 👀 Verificando EURJPY-OTC  | Fora do horário do quadrante (Minuto atual: 53:00)
+2026-06-19 13:54:00,108 | INFO    | 👀 Verificando EURJPY-OTC  | Fora do horário do quadrante (Minuto atual: 54:00)
+2026-06-19 13:54:00,360 | INFO    | 👀 Verificando GBPJPY-OTC  | Fora do horário do quadrante (Minuto atual: 54:00)
+2026-06-19 13:54:45,335 | INFO    | 🎯 SINAL MHI IDENTIFICADO: EURGBP-OTC -> PUT | MHI Minoria Vermelha (['VERDE', 'VERDE', 'VERDE']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 13:54:45,770 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | EURGBP-OTC | PUT | $4.40
+2026-06-19 13:54:45,772 | INFO    | ⏳ Aguardando processamento do resultado (Id: 14004554605)...
+2026-06-19 13:54:56,083 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 13:54:56,989 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 13:54:59,347 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8576.65
+2026-06-19 13:55:04,145 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 13:55:10,704 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 13:55:11,467 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 13:55:14,218 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8576.65
+2026-06-19 13:55:18,968 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 13:55:19,239 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 13:55:22,216 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8576.65
+2026-06-19 13:55:26,719 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 13:55:27,265 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 13:55:27,968 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 13:55:33,021 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 13:55:35,046 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8576.65
+2026-06-19 13:55:38,786 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 13:55:39,076 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 13:55:41,431 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8576.65
+2026-06-19 13:55:46,251 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 13:55:52,855 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 13:55:53,515 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 13:55:54,702 | INFO    | 🛑 Encerrado manualmente.
+2026-06-19 13:58:40,155 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 13:58:44,173 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8584.88
+2026-06-19 13:58:44,453 | INFO    | ============================================================
+2026-06-19 13:58:44,453 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8584.88
+2026-06-19 13:58:44,453 | INFO    | ============================================================
+2026-06-19 13:58:44,733 | INFO    | ------------------------------------------------------------
+2026-06-19 13:58:44,733 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 13:58:44,733 | INFO    |  • Saldo em Conta : $8584.88
+2026-06-19 13:58:44,733 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 13:58:44,733 | INFO    |  • Placar do Dia  : 0 WINS — 0 LOSSES
+2026-06-19 13:58:44,733 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 13:58:44,733 | INFO    | ------------------------------------------------------------
+2026-06-19 13:58:45,054 | ERROR   | Erro no loop central: name 'os' is not defined
+2026-06-19 13:58:47,343 | ERROR   | Erro no loop central: name 'os' is not defined
+2026-06-19 13:58:49,639 | ERROR   | Erro no loop central: name 'os' is not defined
+2026-06-19 13:58:51,970 | ERROR   | Erro no loop central: name 'os' is not defined
+2026-06-19 13:58:54,231 | ERROR   | Erro no loop central: name 'os' is not defined
+2026-06-19 13:58:56,565 | ERROR   | Erro no loop central: name 'os' is not defined
+2026-06-19 13:58:58,868 | ERROR   | Erro no loop central: name 'os' is not defined
+2026-06-19 13:59:01,316 | ERROR   | Erro no loop central: name 'os' is not defined
+2026-06-19 14:00:29,889 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:00:35,187 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8584.88
+2026-06-19 14:02:11,812 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:02:16,123 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8584.88
+2026-06-19 14:02:16,417 | INFO    | ============================================================
+2026-06-19 14:02:16,417 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8584.88
+2026-06-19 14:02:16,418 | INFO    | ============================================================
+2026-06-19 14:02:16,702 | INFO    | ------------------------------------------------------------
+2026-06-19 14:02:16,702 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 14:02:16,702 | INFO    |  • Saldo em Conta : $8584.88
+2026-06-19 14:02:16,702 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 14:02:16,702 | INFO    |  • Placar do Dia  : 0 WINS — 0 LOSSES
+2026-06-19 14:02:16,702 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 14:02:16,702 | INFO    | ------------------------------------------------------------
+2026-06-19 14:03:00,094 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 3:00)
+2026-06-19 14:03:00,361 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 3:00)
+2026-06-19 14:03:00,638 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 3:00)
+2026-06-19 14:03:00,638 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 14:03:00,640 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 14:03:00,959 | INFO    | 👀 Verificando USDJPY-OTC  | Fora do horário do quadrante (Minuto atual: 3:00)
+2026-06-19 14:04:00,116 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 4:00)
+2026-06-19 14:04:00,400 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 4:00)
+2026-06-19 14:04:00,647 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 4:00)
+2026-06-19 14:04:00,648 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 14:04:00,648 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 14:04:45,319 | INFO    | 🎯 SINAL MHI IDENTIFICADO: USDCHF-OTC -> PUT | MHI Minoria Vermelha (['VERDE', 'VERMELHA', 'VERDE']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 14:04:45,860 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | USDCHF-OTC | PUT | $4.40
+2026-06-19 14:04:45,864 | INFO    | ⏳ Aguardando fechamento da vela (Id: 14004577849)...
+2026-06-19 14:05:58,151 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:05:59,260 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:05:59,604 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 14:06:04,665 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:06:06,643 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.71
+2026-06-19 14:06:10,393 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:06:10,671 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:06:11,263 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 14:06:11,263 | INFO    | ❌ Resultado Processado: LOSS (-4.40)
+2026-06-19 14:06:16,271 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:06:19,252 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.71
+2026-06-19 14:06:22,061 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:06:22,358 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 14:06:27,381 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:06:29,711 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.71
+2026-06-19 14:06:36,581 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:06:39,817 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.71
+2026-06-19 14:08:14,326 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:08:18,449 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.71
+2026-06-19 14:08:18,747 | INFO    | ============================================================
+2026-06-19 14:08:18,747 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8588.71
+2026-06-19 14:08:18,747 | INFO    | ============================================================
+2026-06-19 14:08:19,328 | INFO    | ------------------------------------------------------------
+2026-06-19 14:08:19,328 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 14:08:19,328 | INFO    |  • Saldo em Conta : $8588.71
+2026-06-19 14:08:19,328 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 14:08:19,328 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 14:08:19,328 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 14:08:19,328 | INFO    | ------------------------------------------------------------
+2026-06-19 14:09:44,481 | INFO    | 🎯 SINAL MHI IDENTIFICADO: GBPJPY-OTC -> CALL | MHI Minoria Verde (['VERMELHA', 'VERDE', 'VERMELHA']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 14:09:45,184 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | GBPJPY-OTC | CALL | $4.40
+2026-06-19 14:10:56,189 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:10:56,868 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:10:59,775 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8584.31
+2026-06-19 14:11:04,511 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:11:04,919 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:11:07,753 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:11:12,608 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:11:12,865 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:11:15,874 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:11:20,701 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:11:20,951 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:11:23,847 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:11:28,766 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:11:35,642 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:11:36,646 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:11:37,284 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 14:11:42,324 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:11:44,410 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:11:48,099 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:11:48,238 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:11:48,335 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 14:11:53,336 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:11:54,784 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:11:55,033 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:12:00,410 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:12:01,542 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:12:03,197 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:12:08,495 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:12:09,545 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:12:09,621 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 14:12:14,653 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:12:16,637 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:12:20,043 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:12:20,627 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:12:21,012 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 14:12:26,046 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:12:28,442 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:12:31,834 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:12:32,286 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 14:12:33,034 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:12:37,318 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:12:38,890 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:12:39,357 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:12:40,158 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:12:40,547 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 14:12:45,596 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:12:47,960 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:12:51,049 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:12:51,827 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:12:52,001 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 14:12:57,018 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:12:59,209 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:13:05,030 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:13:25,740 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:13:30,577 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8592.54
+2026-06-19 14:13:30,906 | INFO    | ============================================================
+2026-06-19 14:13:30,906 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8592.54
+2026-06-19 14:13:30,906 | INFO    | ============================================================
+2026-06-19 14:13:31,453 | INFO    | ------------------------------------------------------------
+2026-06-19 14:13:31,453 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 14:13:31,454 | INFO    |  • Saldo em Conta : $8592.54
+2026-06-19 14:13:31,454 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 14:13:31,456 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 14:13:31,456 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 14:13:31,456 | INFO    | ------------------------------------------------------------
+2026-06-19 14:14:00,666 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 14:00)
+2026-06-19 14:14:00,946 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 14:00)
+2026-06-19 14:14:44,689 | INFO    | 🎯 SINAL MHI IDENTIFICADO: EURUSD-OTC -> CALL | MHI Minoria Verde (['VERMELHA', 'VERMELHA', 'VERDE']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 14:14:45,405 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | EURUSD-OTC | CALL | $4.40
+2026-06-19 14:15:57,415 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:15:57,791 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:16:00,574 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.14
+2026-06-19 14:16:04,919 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:16:05,683 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:16:06,101 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 14:16:11,151 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:16:12,993 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.14
+2026-06-19 14:16:16,187 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:16:16,897 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:16:17,244 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 14:16:22,256 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:16:25,345 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.14
+2026-06-19 14:16:28,082 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:16:28,702 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 14:16:29,237 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:16:33,718 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 14:16:35,421 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.14
+2026-06-19 14:16:35,833 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 14:16:36,741 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 14:16:37,282 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 18:25:31,155 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 18:25:36,952 | INFO    | ✅ Conectado com Sucesso! [PRACTICE] Saldo: $8588.14
+2026-06-19 18:25:37,234 | INFO    | ============================================================
+2026-06-19 18:25:37,234 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8588.14
+2026-06-19 18:25:37,234 | INFO    | ============================================================
+2026-06-19 18:25:37,828 | INFO    | ------------------------------------------------------------
+2026-06-19 18:25:37,828 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 18:25:37,828 | INFO    |  • Saldo em Conta : $8588.14
+2026-06-19 18:25:37,828 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 18:25:37,828 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 18:25:37,828 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 18:25:37,828 | INFO    | ------------------------------------------------------------
+2026-06-19 18:26:00,203 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 26:00)
+2026-06-19 18:26:00,504 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 26:00)
+2026-06-19 18:26:00,787 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 26:00)
+2026-06-19 18:26:00,787 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 18:26:00,788 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 18:27:00,188 | INFO    | 👀 Verificando GBPJPY-OTC  | Fora do horário do quadrante (Minuto atual: 27:00)
+2026-06-19 18:28:00,054 | INFO    | 👀 Verificando USDJPY-OTC  | Fora do horário do quadrante (Minuto atual: 28:00)
+2026-06-19 18:28:00,343 | INFO    | 👀 Verificando NZDUSD-OTC  | Fora do horário do quadrante (Minuto atual: 28:00)
+2026-06-19 18:28:00,634 | INFO    | 👀 Verificando USDCHF-OTC  | Fora do horário do quadrante (Minuto atual: 28:00)
+2026-06-19 18:28:00,912 | INFO    | 👀 Verificando EURJPY-OTC  | Fora do horário do quadrante (Minuto atual: 28:00)
+2026-06-19 18:29:00,077 | INFO    | 👀 Verificando USDCHF-OTC  | Fora do horário do quadrante (Minuto atual: 29:00)
+2026-06-19 18:29:00,360 | INFO    | 👀 Verificando EURJPY-OTC  | Fora do horário do quadrante (Minuto atual: 29:00)
+2026-06-19 18:29:00,701 | INFO    | 👀 Verificando GBPJPY-OTC  | Fora do horário do quadrante (Minuto atual: 29:00)
+2026-06-19 18:29:44,495 | INFO    | 🎯 SINAL MHI IDENTIFICADO: NZDUSD-OTC -> CALL | MHI Minoria Verde (['VERDE', 'VERMELHA', 'VERMELHA']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 18:29:45,137 | WARNING | Ordem recusada pela corretora para o ativo NZDUSD-OTC.
+2026-06-19 18:29:47,064 | INFO    | 🎯 SINAL MHI IDENTIFICADO: USDCHF-OTC -> CALL | MHI Minoria Verde (['VERDE', 'VERMELHA', 'VERMELHA']) | Mercado Consolidado dentro das Bandas.
+2026-06-19 18:29:47,706 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | USDCHF-OTC | CALL | $4.40
+2026-06-19 18:30:59,789 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 18:31:08,673 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 18:31:18,893 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 18:31:26,009 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 18:57:41,377 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 18:57:44,157 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8591.97
+2026-06-19 18:57:44,447 | INFO    | ============================================================
+2026-06-19 18:57:44,447 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8591.97
+2026-06-19 18:57:44,447 | INFO    | ============================================================
+2026-06-19 18:57:44,986 | INFO    | ------------------------------------------------------------
+2026-06-19 18:57:44,986 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 18:57:44,987 | INFO    |  • Saldo em Conta : $8591.97
+2026-06-19 18:57:44,987 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 18:57:44,988 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 18:57:44,988 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 18:57:44,988 | INFO    | ------------------------------------------------------------
+2026-06-19 18:58:00,141 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 58:00)
+2026-06-19 18:58:00,440 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 58:00)
+2026-06-19 18:58:00,723 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 58:00)
+2026-06-19 18:58:00,724 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 18:58:00,724 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 18:59:44,705 | INFO    | 🎯 SINAL MHI IDENTIFICADO: EURUSD-OTC -> PUT | MHI Minoria Vermelha (['VERDE', 'VERDE', 'VERMELHA']) | Mercado consolidado dentro das Bandas.
+2026-06-19 18:59:45,344 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | EURUSD-OTC | PUT | $4.40
+2026-06-19 18:59:55,347 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 18:59:56,173 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 18:59:58,626 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:00:03,432 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:00:03,829 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:00:07,140 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:00:11,595 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:00:12,317 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:00:14,657 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:00:19,160 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:00:19,687 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:00:22,141 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:00:26,709 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:00:27,346 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:00:30,015 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:00:34,767 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:00:35,126 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:00:38,017 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:00:42,488 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:00:43,094 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:00:45,682 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:00:50,408 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:00:50,814 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:00:54,207 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:00:58,627 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:00:59,335 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:01:01,609 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:01:06,047 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:01:06,767 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:01:09,127 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:01:13,703 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:01:14,260 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:01:16,657 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:01:21,110 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:01:21,829 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:01:24,230 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:01:28,807 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:01:29,298 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:01:31,907 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:01:36,486 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:01:36,992 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:01:40,015 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:01:44,813 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:01:45,095 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:01:47,807 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:01:52,513 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:01:52,985 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:01:54,784 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:01:59,632 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:01:59,875 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:02:02,766 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:02:07,501 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:02:07,867 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:02:10,789 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:02:15,282 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:02:15,938 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:02:18,705 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:02:23,423 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:02:23,837 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:02:27,141 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:02:31,907 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:02:32,234 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:02:35,417 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:02:39,939 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:02:40,544 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:02:42,500 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:02:47,158 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:02:47,589 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:02:50,297 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:02:54,986 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:02:55,397 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:02:58,673 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:03:03,168 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:03:03,797 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:03:06,595 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:03:11,378 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:03:11,689 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:03:14,877 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:03:19,672 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:03:19,912 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:03:23,110 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:03:27,564 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:03:28,272 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:03:30,642 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:03:35,019 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:03:35,765 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:03:38,782 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:03:43,453 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:03:43,907 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:03:46,923 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:03:51,736 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:03:52,117 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:03:54,954 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:03:59,626 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:04:00,031 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:04:02,891 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:04:07,627 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:04:08,046 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:04:11,141 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:04:15,985 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:04:16,344 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:04:18,676 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:04:23,298 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:04:23,829 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:04:26,969 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:04:31,752 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:04:32,065 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:04:35,719 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:04:40,534 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:04:40,754 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:04:44,041 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:04:48,878 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:04:49,188 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:04:51,926 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:04:56,376 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:04:57,097 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:04:59,221 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:05:03,969 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:05:04,486 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:05:08,001 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:05:12,735 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:05:13,183 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:05:15,835 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:05:20,302 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:05:20,938 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:05:23,469 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:05:27,938 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:05:28,609 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:05:31,827 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:05:36,518 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:05:36,876 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:05:40,094 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:05:44,940 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:05:45,282 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:05:48,922 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:05:53,480 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:05:54,106 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:05:56,725 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:06:01,422 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:06:01,828 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:06:05,111 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:06:09,610 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:06:10,266 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:06:12,860 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:06:17,768 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:06:17,972 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:18:48,532 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:18:51,538 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8587.57
+2026-06-19 19:18:51,844 | INFO    | ============================================================
+2026-06-19 19:18:51,844 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8587.57
+2026-06-19 19:18:51,846 | INFO    | ============================================================
+2026-06-19 19:18:52,362 | INFO    | ------------------------------------------------------------
+2026-06-19 19:18:52,362 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 19:18:52,363 | INFO    |  • Saldo em Conta : $8587.57
+2026-06-19 19:18:52,363 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 19:18:52,363 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 19:18:52,363 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 19:18:52,365 | INFO    | ------------------------------------------------------------
+2026-06-19 19:19:00,056 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 19:00)
+2026-06-19 19:19:00,346 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 19:00)
+2026-06-19 19:19:00,641 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 19:00)
+2026-06-19 19:19:00,641 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 19:19:00,646 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 19:19:00,933 | INFO    | 👀 Verificando USDJPY-OTC  | Fora do horário do quadrante (Minuto atual: 19:00)
+2026-06-19 19:19:44,401 | INFO    | 🎯 SINAL MHI IDENTIFICADO: EURUSD-OTC -> CALL | MHI Minoria Verde (['VERMELHA', 'VERMELHA', 'VERDE']) | Mercado consolidado dentro das Bandas.
+2026-06-19 19:19:45,121 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | EURUSD-OTC | CALL | $4.40
+2026-06-19 19:19:55,124 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:19:55,949 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:19:58,966 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8583.17
+2026-06-19 19:20:03,389 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:20:04,038 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:20:04,516 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 19:20:09,563 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 19:20:11,689 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8583.17
+2026-06-19 19:20:14,588 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:20:15,530 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:20:15,663 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 19:20:20,698 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 19:20:24,629 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8583.17
+2026-06-19 19:20:27,409 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:20:30,827 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8583.17
+2026-06-19 19:23:46,124 | ERROR   | Connection is already closed.
+2026-06-19 19:25:38,454 | ERROR   | Connection is already closed.
+2026-06-19 19:25:38,459 | ERROR   | Connection is already closed.
+2026-06-19 19:25:38,459 | ERROR   | Connection is already closed.
+2026-06-19 19:26:10,018 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:26:15,785 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8583.17
+2026-06-19 19:26:16,234 | INFO    | ============================================================
+2026-06-19 19:26:16,234 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8583.17
+2026-06-19 19:26:16,235 | INFO    | ============================================================
+2026-06-19 19:26:17,048 | INFO    | ------------------------------------------------------------
+2026-06-19 19:26:17,048 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 19:26:17,052 | INFO    |  • Saldo em Conta : $8583.17
+2026-06-19 19:26:17,055 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 19:26:17,057 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 19:26:17,057 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 19:26:17,061 | INFO    | ------------------------------------------------------------
+2026-06-19 19:27:00,123 | INFO    | 👀 Verificando GBPJPY-OTC  | Fora do horário do quadrante (Minuto atual: 27:00)
+2026-06-19 19:28:00,235 | INFO    | 👀 Verificando USDCHF-OTC  | Fora do horário do quadrante (Minuto atual: 28:00)
+2026-06-19 19:28:00,655 | INFO    | 👀 Verificando EURJPY-OTC  | Fora do horário do quadrante (Minuto atual: 28:00)
+2026-06-19 19:29:00,081 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 29:00)
+2026-06-19 19:29:00,082 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 19:29:00,082 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 19:29:00,606 | INFO    | 👀 Verificando USDJPY-OTC  | Fora do horário do quadrante (Minuto atual: 29:00)
+2026-06-19 19:29:44,525 | INFO    | 🎯 SINAL MHI IDENTIFICADO: EURJPY-OTC -> PUT | MHI Minoria Vermelha (['VERDE', 'VERDE', 'VERDE']) | Mercado consolidado dentro das Bandas.
+2026-06-19 19:29:45,971 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | EURJPY-OTC | PUT | $4.40
+2026-06-19 19:29:55,984 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:29:57,017 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:29:57,589 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 19:30:02,632 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 19:30:06,898 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8578.77
+2026-06-19 19:30:08,715 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:30:09,982 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:30:10,496 | ERROR   | Erro de conexão: socket is already closed.
+2026-06-19 19:30:15,544 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 19:30:18,613 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8578.77
+2026-06-19 19:30:20,781 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:30:21,511 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:30:21,929 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 19:30:26,949 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 19:30:31,157 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8578.77
+2026-06-19 19:30:32,644 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:30:33,019 | ERROR   | Erro de conexão: Expecting value: line 1 column 1 (char 0)
+2026-06-19 19:30:33,929 | ERROR   | **error** get_betinfo time out need reconnect
+2026-06-19 19:30:38,069 | INFO    | Conectando à IQ Option (tentativa 2/4)...
+2026-06-19 19:30:42,635 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8578.77
+2026-06-19 19:30:45,536 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:30:49,507 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8578.77
+2026-06-19 19:34:58,073 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:35:04,176 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8578.77
+2026-06-19 19:35:04,534 | INFO    | ============================================================
+2026-06-19 19:35:04,534 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8578.77
+2026-06-19 19:35:04,534 | INFO    | ============================================================
+2026-06-19 19:35:05,970 | INFO    | ------------------------------------------------------------
+2026-06-19 19:35:05,970 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 19:35:05,970 | INFO    |  • Saldo em Conta : $8578.77
+2026-06-19 19:35:05,970 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 19:35:05,970 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 19:35:05,970 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 19:35:05,970 | INFO    | ------------------------------------------------------------
+2026-06-19 19:36:00,260 | INFO    | 👀 Verificando USDCHF-OTC  | Fora do horário do quadrante (Minuto atual: 36:00)
+2026-06-19 19:36:00,602 | INFO    | 👀 Verificando EURJPY-OTC  | Fora do horário do quadrante (Minuto atual: 36:00)
+2026-06-19 19:36:00,925 | INFO    | 👀 Verificando GBPJPY-OTC  | Fora do horário do quadrante (Minuto atual: 36:00)
+2026-06-19 19:37:00,511 | INFO    | 👀 Verificando GBPUSD-OTC  | Fora do horário do quadrante (Minuto atual: 37:00)
+2026-06-19 19:37:00,512 | INFO    | 👀 Verificando AUDUSD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 19:37:00,512 | INFO    | 👀 Verificando USDCAD-OTC  | Ativo indisponível ou offline no momento
+2026-06-19 19:38:00,411 | INFO    | 👀 Verificando EURUSD-OTC  | Fora do horário do quadrante (Minuto atual: 38:00)
+2026-06-19 19:38:00,794 | INFO    | 👀 Verificando EURGBP-OTC  | Fora do horário do quadrante (Minuto atual: 38:00)
+2026-06-19 19:39:00,257 | INFO    | 👀 Verificando USDJPY-OTC  | Fora do horário do quadrante (Minuto atual: 39:00)
+2026-06-19 19:39:00,682 | INFO    | 👀 Verificando NZDUSD-OTC  | Fora do horário do quadrante (Minuto atual: 39:00)
+2026-06-19 19:39:44,676 | INFO    | 🎯 SINAL MHI IDENTIFICADO: USDCHF-OTC -> PUT | MHI Minoria Vermelha (['VERMELHA', 'VERDE', 'VERDE']) | Mercado consolidado dentro das Bandas.
+2026-06-19 19:39:46,314 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | USDCHF-OTC | PUT | $4.40
+2026-06-19 19:39:46,318 | INFO    | ⏳ Aguardando expiração da ordem (60s)...
+2026-06-19 19:43:51,968 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 19:43:59,218 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8574.37
+2026-06-19 19:43:59,814 | INFO    | ============================================================
+2026-06-19 19:43:59,814 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8574.37
+2026-06-19 19:43:59,816 | INFO    | ============================================================
+2026-06-19 19:44:00,720 | INFO    | ------------------------------------------------------------
+2026-06-19 19:44:00,720 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 19:44:00,720 | INFO    |  • Saldo em Conta : $8574.37
+2026-06-19 19:44:00,720 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 19:44:00,720 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 19:44:00,720 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 19:44:00,720 | INFO    | ------------------------------------------------------------
+2026-06-19 19:44:44,688 | INFO    | 🎯 SINAL MHI IDENTIFICADO: EURGBP-OTC -> CALL | MHI Minoria Verde (['VERDE', 'VERMELHA', 'VERMELHA']) | Mercado consolidado dentro das Bandas.
+2026-06-19 19:44:45,833 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | EURGBP-OTC | CALL | $4.40
+2026-06-19 19:44:45,834 | INFO    | ⏳ Aguardando expiração da ordem (60s)...
+2026-06-19 19:45:48,835 | INFO    | 🔍 DEBUG | id_ordem=14005304497 | tem check_win_v3=True
+2026-06-19 19:59:01,163 | INFO    | ------------------------------------------------------------
+2026-06-19 19:59:01,188 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 19:59:01,206 | INFO    |  • Saldo em Conta : $8578.20
+2026-06-19 19:59:01,215 | INFO    |  • Resultado Hoje : $+3.83
+2026-06-19 19:59:01,233 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 19:59:01,266 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 19:59:01,281 | INFO    | ------------------------------------------------------------
+2026-06-19 20:14:02,142 | INFO    | ------------------------------------------------------------
+2026-06-19 20:14:02,158 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 20:14:02,184 | INFO    |  • Saldo em Conta : $8578.20
+2026-06-19 20:14:02,204 | INFO    |  • Resultado Hoje : $+3.83
+2026-06-19 20:14:02,239 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 20:14:02,259 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 20:14:02,309 | INFO    | ------------------------------------------------------------
+2026-06-19 20:29:03,125 | INFO    | ------------------------------------------------------------
+2026-06-19 20:29:03,156 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 20:29:03,178 | INFO    |  • Saldo em Conta : $8578.20
+2026-06-19 20:29:03,194 | INFO    |  • Resultado Hoje : $+3.83
+2026-06-19 20:29:03,226 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 20:29:03,249 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 20:29:03,269 | INFO    | ------------------------------------------------------------
+2026-06-19 20:38:54,400 | INFO    | Conectando à IQ Option (tentativa 1/4)...
+2026-06-19 20:39:00,986 | INFO    | ✅ Conectado com sucesso! [PRACTICE] Saldo: $8578.20
+2026-06-19 20:39:01,382 | INFO    | ============================================================
+2026-06-19 20:39:01,382 | INFO    |  🌅 CICLO DIÁRIO ALINHADO | Saldo Base: $8578.20
+2026-06-19 20:39:01,382 | INFO    | ============================================================
+2026-06-19 20:39:02,129 | INFO    | ------------------------------------------------------------
+2026-06-19 20:39:02,129 | INFO    | 🕒 MONITORAMENTO VSR — STATUS DA SESSÃO
+2026-06-19 20:39:02,129 | INFO    |  • Saldo em Conta : $8578.20
+2026-06-19 20:39:02,129 | INFO    |  • Resultado Hoje : $+0.00
+2026-06-19 20:39:02,129 | INFO    |  • Placar do Dia  : 0 WINS — 1 LOSSES
+2026-06-19 20:39:02,129 | INFO    |  • Status do Robô : Varrendo ativos via MHI + Bollinger...
+2026-06-19 20:39:02,129 | INFO    | ------------------------------------------------------------
+2026-06-19 20:39:45,839 | INFO    | 🎯 SINAL MHI IDENTIFICADO: EURUSD-OTC -> PUT | MHI Minoria Vermelha (['VERDE', 'VERDE', 'VERDE']) | Mercado consolidado dentro das Bandas.
+2026-06-19 20:39:46,764 | INFO    | ⚡ ENTRADA MHI ENVIADA VIA API | EURUSD-OTC | PUT | $4.40
+2026-06-19 20:39:46,766 | INFO    | ⏳ Aguardando expiração da ordem (60s)...
+2026-07-01 14:56:27,567 | INFO    | ============================================================
+2026-07-01 14:56:27,567 | INFO    |   GERENCIADOR AUTÔNOMO VSR — INICIANDO
+2026-07-01 14:56:27,567 | INFO    |   Estratégia: QUADRANTE
+2026-07-01 14:56:27,567 | INFO    | ============================================================
+2026-07-01 14:56:27,567 | INFO    | Conectando à IQ Option (tentativa 1/7)...
+2026-07-01 14:56:31,599 | INFO    | ✅ Conectado! Conta PRACTICE | Saldo $8516.51
+2026-07-01 14:56:31,963 | INFO    | 🌅 Novo dia iniciado | Saldo: $8516.51
+2026-07-01 14:56:32,362 | WARNING | ⏸ PAUSA AUTOMÁTICA: ⚠️ 5 losses seguidos — mercado hostil

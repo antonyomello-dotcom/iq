@@ -1,0 +1,49 @@
+{
+  "iq_option": {
+    "email": "antonyo.mello@gmail.com",
+    "password": "16253411Ac#",
+    "conta": "PRACTICE"
+  },
+  "estrategia": "quadrante",
+  "ativos": [
+    "EURUSD-OTC",
+    "EURGBP-OTC",
+    "GBPUSD-OTC",
+    "AUDUSD-OTC",
+    "USDCAD-OTC",
+    "USDJPY-OTC",
+    "NZDUSD-OTC",
+    "USDCHF-OTC",
+    "EURJPY-OTC",
+    "GBPJPY-OTC"
+  ],
+  "banca": {
+    "valor_minimo_entrada": 1.0,
+    "valor_maximo_entrada": 5.0,
+    "percentual_max_entrada": 2.0
+  },
+  "metas": {
+    "lucro_diario_alvo": 50.0,
+    "perda_diaria_max": -30.0,
+    "max_operacoes_dia": 80
+  },
+  "gale": {
+    "max_gales": 2,
+    "multiplicador": 2.2
+  },
+  "auto_pausa": {
+    "max_losses_seguidos": 4,
+    "winrate_min_ultimas_10": 35.0,
+    "minutos_cooldown_apos_pausa": 20
+  },
+  "horario": {
+    "hora_inicio": 8,
+    "hora_fim": 22,
+    "operar_fim_de_semana": true
+  },
+  "filtro_historico": {
+    "usar_catalogacao": true,
+    "winrate_minima_horario": 48.0,
+    "amostras_minimas_horario": 15
+  }
+}
