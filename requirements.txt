@@ -1,2 +1,2 @@
-iqoptionapi
+git+https://github.com/LuizFritsch/iqoptionapi.git
 pandas
